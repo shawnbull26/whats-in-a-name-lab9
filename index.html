@@ -9,16 +9,10 @@
   </head>
   <body>
     <h1>Random Name Generator</h1>
-    <!-- <nav>
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-    </nav> -->
     <div x-data="{ 
       count: Math.floor(Math.random() * 10) + 1,
 
-      items : ['bob', 'joe', 'billy', 'susan', 'curtis', 'jamie', 'allison', 'marissa', 'peter', 'sarah', 'lee'],
+      items : ['Bob', 'Joe', 'Billy', 'Susan', 'Curtis', 'Jamie', 'Allison', 'Marissa', 'Peter', 'Sarah', 'Lee'],
 
     }">
       <button x-on:click="count = Math.floor(Math.random() * 10) + 1">Generate a name...</button>
