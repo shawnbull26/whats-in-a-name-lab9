@@ -4,16 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homepage</title>
-    <link rel="stylesheet" href="screen.css">
+    <link rel="stylesheet" href="tufte.css"/>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
   </head>
   <body>
-    <h1>Home</h1>
-    <nav>
+    <h1>Random Name Generator</h1>
+    <!-- <nav>
       <ul>
         <li><a href="index.html" class="active">Home</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
-    </nav>
+    </nav> -->
+    <div x-data="{ 
+      count: Math.floor(Math.random() * 10) + 1,
+
+      items : ['bob', 'joe', 'billy', 'susan', 'curtis', 'jamie', 'allison', 'marissa', 'peter', 'sarah', 'lee'],
+
+    }">
+      <button x-on:click="count = Math.floor(Math.random() * 10) + 1">Generate a name...</button>
+ 
+      <h1><span x-text="items[count] + ' ('+ count + ')'"></span></h1>
+    </div>
     <script src="index.js"></script>
   </body>
 </html>
